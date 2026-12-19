@@ -10,7 +10,7 @@
 
 I'm **The Log Rat**. I make games that run in the browser, mostly the kind you play with the lights off.
 
-### 🌲 Building now: *Hallow Pines*
+### 🌲 Building now: *Hollow Pines*
 
 A first-person survival game set in a forest that doesn't end. Also known as *Loggers Woods*.
 
