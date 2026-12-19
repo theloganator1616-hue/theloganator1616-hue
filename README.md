@@ -12,7 +12,9 @@ I'm **The Log Rat**. I make games that run in the browser, mostly the kind you p
 
 ### 🌲 Building now: *Hallow Pines*
 
-A first-person survival game set in a forest that doesn't end.
+A first-person survival game set in a forest that doesn't end. Also known as *Loggers Woods*.
+
+**[▶ Play it free in your browser](https://theloganator1616-hue.github.io/loggers-woods/)**
 
 - 🪓 Snap twigs and knap flint, then work your way up to a furnace and iron tools
 - 🔥 Keep the fire lit. Every night something from the old stories comes hunting, and each one has a different weakness
@@ -22,7 +24,7 @@ A first-person survival game set in a forest that doesn't end.
 - 📡 Build a signal beacon on a mountaintop, survive one last night, and maybe get out
 - 🎵 Every sound, from the footsteps to the creepy dusk music, is made in code. There isn't a single audio file
 
-Made with plain JavaScript, **Three.js** and **Vite**. It's in development and the repo is private for now.
+Made with plain JavaScript, **Three.js** and **Vite**. It's in development: the game is free to play, and the source code is private for now.
 
 ### 🛠️ Tools of the trade
 
